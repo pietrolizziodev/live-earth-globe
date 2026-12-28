@@ -134,7 +134,7 @@ flowchart LR
 - Wikipedia limits how many requests an address can make. When it refuses, the page says so. Coordinates and the 51 places of the list still work. Sometimes the photo search is busy: then you get the text without a photo.
 - Tested in Chromium only. The automatic tests replace the network with saved answers. `npm run test:live` uses the real services: on 28 December 2026 earthquakes, events, clouds, rain, satellite pictures and mountains all answered. Text and photos from Wikipedia were checked in the published demo.
 - On a slow connection the first picture of the Earth takes a while (15 seconds in one test), and a close-up needs about 20 seconds to become sharp.
-- Frames per second are measured only on a machine without a graphics card: 6.5 on average at 1280×720. [Method, numbers, and how to measure yours](docs/fps.md).
+- Frames per second: 55.5 on average on a laptop with Intel HD Graphics 620, in a small 404×610 window, with a few late frames. On a machine without a graphics card, 6.5 at 1280×720. A full-size window on a real graphics card is not measured yet. [Method, numbers, and how to measure yours](docs/fps.md).
 
 ## Run and test
 

@@ -23,7 +23,13 @@ The same measure in three places:
 | Computer, 1280×720, medium quality forced | 1280×720 | medium | 4.4 | 4.2 |
 | Phone screen, 390×844 | 292×633 | minimal | 13.8 | 11.5 |
 
-I have no numbers yet from a real graphics card or a real phone. Open the demo with `?fps`, press the button, and send me yours in an issue.
+28 December 2026, published demo, in the page with `?fps`: one round on a laptop with an **integrated graphics card** (Intel HD Graphics 620), in a small window.
+
+| Case | Window | Quality chosen | Average | Slowest 1% |
+|---|---|---|---|---|
+| Laptop, small window | 404×610 | phone | 55.5 | 13.2 |
+
+The average is smooth, but 13.2 means that a few frames arrive late. I have no numbers yet from a full-size window on a real graphics card or from a real phone. Open the demo with `?fps`, press the button, and send me yours in an issue.
 
 ## At rest
 
