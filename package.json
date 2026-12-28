@@ -1,0 +1,65 @@
+{
+  "name": "live-earth-globe",
+  "version": "1.0.0",
+  "description": "A 3D Earth for the browser with live earthquakes, natural events, rain, clouds, day and night. No API keys, no server.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node scripts/build.mjs --check && node --test test/unit/core.test.mjs test/unit/repo.test.mjs",
+    "test:browser": "node test/browser/run.mjs",
+    "fps": "node scripts/fps.mjs",
+    "media": "node scripts/record.mjs",
+    "test:live": "node test/browser/live.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0"
+  },
+  "keywords": [
+    "globe",
+    "earth",
+    "3d",
+    "cesium",
+    "webgl",
+    "earthquakes",
+    "nasa",
+    "usgs",
+    "visualization"
+  ],
+  "author": "Pietro Lizzio",
+  "bin": {
+    "live-earth-globe": "bin/live-earth-globe.mjs"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./dist/*": "./dist/*",
+    "./assets/*": "./assets/*",
+    "./vendor/*": "./vendor/*"
+  },
+  "files": [
+    "bin",
+    "src",
+    "dist",
+    "demo",
+    "assets",
+    "vendor",
+    "index.html",
+    "scripts/serve.mjs",
+    "THIRD_PARTY_NOTICES.md",
+    "docs/sources.md"
+  ],
+  "peerDependencies": {
+    "cesium": "^1.147.0"
+  },
+  "peerDependenciesMeta": {
+    "cesium": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

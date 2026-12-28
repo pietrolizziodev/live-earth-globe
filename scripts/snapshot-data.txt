@@ -1,0 +1,81 @@
+# USGS, 4.5_week.geojson, generated 2026-12-23T03:22:04Z. The first 56 of 96 records, in the order of the file.
+# id|longitude|latitude|depth km|magnitude|time ms|place
+us7000u7y7|-172.1082|-17.2391|10|5.2|1797970868767|229 km SE of Hihifo, Tonga
+us7000u7y1|-78.6952|3.902|10|4.7|1797969301062|152 km WSW of Santa Genoveva de Docordó, Colombia
+us7000u7xj|-17.7905|64.6137|10|5.4|1797961411332|120 km S of Akureyri, Iceland
+us7000u7x8|67.6018|-1.3491|10|4.6|1797957479594|Carlsberg Ridge
+us7000u7x6|-3.8537|37.0406|7.412|4.8|1797957155699|2 km WNW of Agrón, Spain
+us7000u7w9|149.3026|-6.5535|68.056|4.5|1797951629682|46 km SW of Kandrian, Papua New Guinea
+us7000u7vj|165.4691|55.5117|10|4.5|1797939198465|203 km ESE of Ust’-Kamchatsk Staryy, Russia
+us7000u7v7|104.4741|-6.0516|30.82|5|1797931813456|111 km SW of Bandar Lampung, Indonesia
+us7000u7uc|-73.5616|-38.9123|34.867|4.9|1797918170246|41 km WSW of Carahue, Chile
+us7000u7u1|-173.463|-18.7536|10|4.7|1797911210062|56 km ESE of Neiafu, Tonga
+us7000u7tr|-73.7341|-38.8972|32.091|4.5|1797906041181|53 km WSW of Carahue, Chile
+us7000u7tf|160.2466|51.8132|23.278|4.9|1797902179029|176 km SE of Vilyuchinsk, Russia
+us7000u7tc|130.447|-5.3599|100.951|4.6|1797900538228|257 km W of Tual, Indonesia
+us7000u7t6|93.6104|32.3849|10|4.5|1797898396262|178 km NE of Nagqu, China
+us7000u7qu|-174.9995|52.2169|118.503|5.5|1797886024311|54 km W of Atka, Alaska
+us7000u7pn|141.4622|29.1149|54.115|5.1|1797879331717|Izu Islands, Japan region
+us7000u7nf|112.8761|-9.4352|35|4.6|1797872202307|136 km S of Dampit, Indonesia
+us7000u7n8|34.3729|-11.1023|10|4.9|1797871985186|28 km W of Liuli, Tanzania
+us7000u7lr|141.9074|38.9596|56.682|4.5|1797858954068|20 km SE of Ōfunato, Japan
+us7000u7lg|43.6766|38.866|10|5.3|1797856837432|32 km ESE of Erciş, Turkey
+us7000u7kb|-65.5325|-27.7143|10|5|1797837791957|8 km NE of La Cocha, Argentina
+us7000u7k7|140.5808|36.1702|40.166|4.6|1797836046166|15 km S of Ōarai, Japan
+us7000u7j0|147.6117|-7.2934|46.888|4.5|1797826260728|85 km SSW of Finschhafen, Papua New Guinea
+us7000u7ir|-174.9116|-17.842|205.106|4.9|1797817725915|132 km NW of Neiafu, Tonga
+us7000u7ic|-92.0008|-0.0743|10|4.8|1797811579742|150 km NW of Puerto Villamil, Ecuador
+us7000u7fm|-66.6695|-23.2648|203.268|4.5|1797777663591|101 km W of El Aguilar, Argentina
+us7000u7fl|57.2327|28.2863|10|4.6|1797777423001|117 km SSE of Kūh Sefīd, Iran
+us7000u7f6|-172.5998|-17.6194|10|5.2|1797772165881|185 km NE of Neiafu, Tonga
+us7000u7ep|146.3345|-5.2479|143.923|4.7|1797763222785|60 km E of Madang, Papua New Guinea
+us7000u7eh|-16.2558|-43.9571|10|4.7|1797759855524|southern Mid-Atlantic Ridge
+us7000u7ea|-27.619|45.951|10|5.4|1797757005246|northern Mid-Atlantic Ridge
+us7000u7e5|126.098|0.5122|35|4.9|1797754615179|146 km WSW of Ternate, Indonesia
+us7000u7e2|-100.3591|-36.1957|10|4.9|1797753670839|southeast of Easter Island
+us7000u7dn|-87.1141|12.4815|123.393|4.9|1797745694452|6 km E of Corinto, Nicaragua
+us7000u7df|130.3766|-5.3676|73.315|4.6|1797742149350|264 km W of Tual, Indonesia
+us7000u7db|58.5184|-31.17|10|4.7|1797739396056|Southwest Indian Ridge
+us7000u7da|58.4951|-31.247|10|4.9|1797739263646|Southwest Indian Ridge
+us7000u7d7|48.2911|32.0558|10|4.5|1797738891634|15 km SSE of Shūsh, Iran
+us7000u7ci|-23.2279|-60.9289|10|5.8|1797728418662|South Sandwich Islands region
+us7000u7cg|-76.6138|19.8674|10|4.8|1797726764682|43 km S of Guisa, Cuba
+us7000u7bx|167.9554|-18.1242|35|4.7|1797718673262|57 km SW of Port-Vila, Vanuatu
+us7000u7bu|166.0975|-11.6288|74.967|4.5|1797717375341|105 km SSE of Lata, Solomon Islands
+us7000u7bn|43.7259|38.91|10|5.8|1797716182332|34 km ESE of Erciş, Turkey
+us7000u7bi|155.1675|49.1678|61.97|4.7|1797713599061|181 km SSW of Severo-Kuril’sk, Russia
+us7000u7b4|-178.6966|-29.0162|213.822|4.5|1797704999491|Kermadec Islands, New Zealand
+us7000u7af|-177.9005|-18.1089|525.171|4.9|1797691413467|294 km E of Levuka, Fiji
+us7000u7ac|70.8944|36.46|210.61|4.5|1797689638751|45 km S of Jurm, Afghanistan
+us7000u79f|26.6955|36.2756|127.872|4.6|1797669045439|43 km SE of Astypálaia, Greece
+us7000u79d|151.5398|-6.181|10|4.5|1797668579141|170 km ESE of Kimbe, Papua New Guinea
+us7000u78j|130.4188|-5.059|10|5.7|1797660181622|252 km SE of Masohi, Indonesia
+us7000u78h|-91.7017|13.9482|35|4.5|1797658973637|44 km SSE of Champerico, Guatemala
+us7000u78e|-91.9133|13.7809|35|5.5|1797656206701|56 km S of Champerico, Guatemala
+us7000u78b|-91.8242|13.8943|35|5.3|1797653551922|45 km SSE of Champerico, Guatemala
+us7000u789|95.6609|16.9002|10|4.6|1797652835529|16 km S of Nyaungdon, Burma (Myanmar)
+us7000u77a|69.0005|34.9484|10|4.9|1797636092707|17 km WSW of Charikar, Afghanistan
+us7000u775|-26.4298|1.0695|10|5|1797634813875|central Mid-Atlantic Ridge
+---
+# NASA EONET v3, events?days=20, read 2026-12-21T08:31Z. All 20 events, last position of each.
+# id|category|longitude|latitude|date|amount|unit|title
+EONET_27297|wildfires|-93.939825|29.692123|2026-12-15T16:30:00Z|2166.00|acres|Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+EONET_27298|wildfires|-95.566083|28.91415|2026-12-15T13:49:00Z|4739.00|acres|Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+EONET_27299|wildfires|-95.822778|28.761167|2026-12-15T13:49:00Z|917.00|acres|Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+EONET_27300|wildfires|-95.271117|29.098483|2026-12-15T13:48:00Z|2145.00|acres|Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas
+EONET_27088|severeStorms|-165.7|-10.5|2026-12-16T18:00:00Z|35.00|kts|Tropical Cyclone Yani
+EONET_27140|wildfires|-114.455283|32.871133|2026-12-11T07:03:00Z|908.00|acres|Wildfire Marsh 2, Yuma, Arizona
+EONET_27141|wildfires|-117.206955|48.41652|2026-12-10T11:47:00Z|515.00|acres|Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+EONET_27005|wildfires|-117.531232|48.808126|2026-12-08T12:38:00Z|1088.00|acres|Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
+EONET_27142|wildfires|-106.603477|37.509806|2026-12-08T11:07:00Z|687.00|acres|Prescribed Fire RX - Race Piles, Rio Grande, Colorado
+EONET_27010|volcanoes|125.407|2.781|2026-12-08T00:00:00Z|||Karangtang Volcano, Indonesia
+EONET_27006|wildfires|-95.2637|29.15425|2026-12-07T09:39:00Z|1094.00|acres|Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas
+EONET_27295|wildfires|-116.191438|44.140261|2026-12-07T09:36:00Z|525.00|acres|Prescribed Fire RX UPPER SHIRTS, Boise, Idaho
+EONET_27008|wildfires|-117.212877|48.44989|2026-12-03T12:56:00Z|825.00|acres|Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington
+EONET_26869|severeStorms|68|-21.4|2026-12-16T12:00:00Z|45.00|kts|Tropical Cyclone Bertrand
+EONET_27009|wildfires|-83.505467|37.0913|2026-12-02T16:21:00Z|2241.00|acres|Prescribed Fire RED - Left Fork RX, Leslie, Kentucky
+EONET_26866|wildfires|-86.753737|31.0263|2026-12-02T08:15:00Z|620.00|acres|Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+EONET_26865|wildfires|-118.710841|42.936235|2026-12-01T10:16:00Z|747.00|acres|Prescribed Fire Ruby Springs RX, Harney, Oregon
+EONET_26867|wildfires|-95.249783|29.156017|2026-12-01T08:58:00Z|1297.00|acres|Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas
+EONET_27068|volcanoes|169.447|-19.532|2026-11-30T00:00:00Z|||Yasur Volcano, Vanuatu
+EONET_26791|wildfires|-85.567703|33.877067|2026-11-25T10:43:00Z|567.00|acres|Wildfire Dugger, Cleburne, Alabama

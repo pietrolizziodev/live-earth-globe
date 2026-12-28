@@ -1,0 +1,35 @@
+# Publishes the demo on GitHub Pages.
+# To turn it on: repository Settings > Pages > Source: "GitHub Actions". Then Actions > pages > Run workflow.
+# After that, remove the # below to publish at every push to main.
+name: pages
+on:
+  workflow_dispatch:
+  # push:
+  #   branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Collect what the demo needs
+        run: |
+          mkdir _site
+          cp -r index.html assets demo dist vendor media LICENSE THIRD_PARTY_NOTICES.md _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

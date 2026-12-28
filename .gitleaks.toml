@@ -1,0 +1,15 @@
+# Two files look like secrets to a scanner, and are not:
+# - vendor/cesium/Cesium.js: CesiumJS ships its own public default token for Cesium ion. This globe never uses it.
+# - dist/live-earth-globe.textures.js: two pictures written as text.
+# `npm test` checks that the first is the untouched npm file and that the second matches assets/.
+title = "live-earth-globe"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "CesiumJS from npm, and two pictures written as text"
+paths = [
+  '''(?:^|/)vendor/cesium/Cesium\.js$''',
+  '''(?:^|/)dist/live-earth-globe\.textures\.js$''',
+]
