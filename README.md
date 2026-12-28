@@ -131,8 +131,9 @@ flowchart LR
 - EONET is curated by people. Many of its winter events are planned burns in the United States: the list puts them last.
 - The stars are drawn, they are not a map of the sky.
 - Clouds are a daily picture: near the pole that is in winter darkness there are none, and the edge is visible.
-- Wikipedia limits how many requests an address can make. When it refuses, the page says so. Coordinates and the 51 places of the list still work.
-- Tested in Chromium only. The automatic tests replace the network with saved answers. `npm run test:live` uses the real services: on 28 December 2026 earthquakes, events, clouds, rain, satellite pictures and mountains all answered. The Wikipedia photos are the part I could not see load from my test machine.
+- Wikipedia limits how many requests an address can make. When it refuses, the page says so. Coordinates and the 51 places of the list still work. Sometimes the photo search is busy: then you get the text without a photo.
+- Tested in Chromium only. The automatic tests replace the network with saved answers. `npm run test:live` uses the real services: on 28 December 2026 earthquakes, events, clouds, rain, satellite pictures and mountains all answered. Text and photos from Wikipedia were checked in the published demo.
+- On a slow connection the first picture of the Earth takes a while (15 seconds in one test), and a close-up needs about 20 seconds to become sharp.
 - Frames per second are measured only on a machine without a graphics card: 6.5 on average at 1280×720. [Method, numbers, and how to measure yours](docs/fps.md).
 
 ## Run and test

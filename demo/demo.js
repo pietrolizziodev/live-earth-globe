@@ -148,6 +148,6 @@
   Promise.all(start.map((name) => show(name, true))).then(() => { document.body.dataset.ready = 'yes'; });
   if (!start.includes('lights')) show('lights', false);
   const { scene } = globe.engine.widget;
-  const off = scene.postRender.addEventListener(() => { if (scene.globe.tilesLoaded) { $('loading').hidden = true; off(); } });
-  setTimeout(() => { $('loading').hidden = true; }, 8000);
+  const off = scene.postRender.addEventListener(() => { if (scene.globe.tilesLoaded && scene.imageryLayers.get(0).ready) { $('loading').hidden = true; off(); } });
+  setTimeout(() => { $('loading').hidden = true; }, 40000);
 })();
