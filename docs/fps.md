@@ -23,7 +23,7 @@ The same measure in three places:
 | Computer, 1280×720, medium quality forced | 1280×720 | medium | 4.4 | 4.2 |
 | Phone screen, 390×844 | 292×633 | minimal | 13.8 | 11.5 |
 
-28 December 2026, published demo, in the page with `?fps`: one round on a laptop with an **integrated graphics card** (Intel HD Graphics 620), in a small window.
+28 December 2026, published demo, in the page with `?fps`: one round on a laptop with an **integrated graphics card**, in a small window.
 
 | Case | Window | Quality chosen | Average | Slowest 1% |
 |---|---|---|---|---|
